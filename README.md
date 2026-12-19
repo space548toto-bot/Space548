@@ -4,7 +4,7 @@
 GitHub Pages로 서빙되며, 커스텀 도메인 `originfarmart.com`에 연결되어 있습니다.
 
 - 사이트: https://originfarmart.com/
-- 기본 주소: https://space548toto-bot.github.io/space548/
+- 기본 주소: https://space548toto-bot.github.io/Space548/ (커스텀 도메인 연결 전 기본 주소 — 지금은 https://originfarmart.com/ 로 301 리다이렉트)
 
 ## 구성
 
